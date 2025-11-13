@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.sqlite3
+
+# Django
+/staticfiles/
+media/
+
+# Node / Vue
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Vite
+*.local
+
+# Env files
+.env
+*.env
+**/.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OneDrive temp files
+~$*
